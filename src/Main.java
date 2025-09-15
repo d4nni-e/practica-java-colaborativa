@@ -1,15 +1,100 @@
+import java.lang.reflect.Array;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        //Tipos de datos
+        /*byte variable1 = 0;
+        System.out.println(variable1);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        short variable2 = 1;
+        System.out.println(variable2);
+
+        int variable3 = 2;
+        System.out.println(variable3);
+
+        float variable4 = 3;
+        System.out.println(variable4);
+
+        double variable5 = 4;
+        System.out.println(variable5);
+
+        char variable6 = 'a';
+        System.out.println(variable6);
+
+        boolean variable7 = true;
+        System.out.println(variable7);
+
+        //Tipos de clases
+
+        String nombre = "Daniela";
+        System.out.println(nombre);
+
+        Integer variable8 = 5; // int variable8 = 5;
+        System.out.println(variable8);
+
+        Double variable9 = 6.0;
+        System.out.println(variable9);
+
+        Array listado[] = new Array[5]; //matriz
+        System.out.println(listado);
+
+        List lista = new ArrayList();
+        lista.add("Daniela"); //Se pueden repertir datos
+        lista.add("Bravo");
+        lista.add("Basante");
+        System.out.println(lista);
+
+        Boolean bool2 = false;
+        System.out.println(bool2);
+
+        Set dias = new HashSet();
+        dias.add("Daniela"); //No guarda datos repetidos
+        dias.add("Bravo");
+        dias.add("daniela");
+        System.out.println(dias);
+
+        //Estructuras de control
+        for (int i = 0; i < 5; i++) {
+            System.out.println(dias);
         }
+
+        int edad = 15;
+
+        if (edad>18) {
+            System.out.println("La edad debe ser menor a 18");
+
+        }
+
+        String hoy = "Lunes";
+        switch (hoy) {
+            case "lunes":
+                System.out.println("Es el primer dia de la semana");
+                break;
+            case "martes":
+                System.out.println("Es el segundo dia de la semana");
+                break;
+            default:
+                System.out.println("Es fin de semana");
+        }*/
+        Persona persona = new Persona();
+        Persona persona2 = new Persona(1080043995, "Daniela", "Bravo", 20);
+        Persona persona3 = new Persona(28082025, "E", "Perla");
+
+        System.out.println(persona2);
+        System.out.println(persona3.getNombre());
+        System.out.println(persona.getEdad());
+        persona.setEdad(1);
+        System.out.println(persona.getEdad());
+
+        System.out.println(persona3.saludar());
+        System.out.println(persona.estudiar(false));
+        System.out.println(persona.estudiar());
+
     }
 }
