@@ -3,7 +3,7 @@ public class CuentaBancaria {
     private String titular;
     private double saldo;
     private String tipoMoneda;
-    private  double balance;
+    private double balance;
 
     public CuentaBancaria(){
 
